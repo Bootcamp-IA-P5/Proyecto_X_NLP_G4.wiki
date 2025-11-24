@@ -16,3 +16,7 @@ Segunda reunión para definir tareas y nomenclatura de ramas
 - Acordamos, a partir del EDA de Mónica, trabajar cada uno en su propio EDA y entrenarlo, con el objetivo de poder comparar los resultados obtenidos por unos y otros. Esta investigación nos va a permitir que todos entendamos la metodología y técnicas a utilizar ante es tipo de problemáticas (el planteado en el briefing de detectar o hacer un seguimiento a los mensajes de odio).
 - En cada rama de EDA saldrán dos ficheros: EDA + preprocesamineto
 - Para el Frontend, en principio, se desarrollará con REACT + vite.
+- Configuración del entorno de trabajo:
+  - > Python 3.11
+  - > Compartimos .gitignore y definimos librerías en requirements.txt para inicio del proyecto
+  
