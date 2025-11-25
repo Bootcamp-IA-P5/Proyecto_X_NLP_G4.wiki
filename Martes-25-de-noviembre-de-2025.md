@@ -27,7 +27,7 @@ Revisión evolución de EDA
 3. Modelado clásico (Notebook 03 – baseline)
         - Sobre text_clean:
              - Tokenización + stopwords + (opcional) stemming/lemmatización.  
-                     > Esto lo puedes dejar “implícito” si usas CountVectorizer / TfidfVectorizer, que ya tokenizan, y simplemente les pasas una lista de stopwords.
+                     > Esto se puede dejar “implícito” si se usa CountVectorizer / TfidfVectorizer, que ya tokenizan, y simplemente se le pasaría una lista de stopwords.
              - Vectorización:
                       > CountVectorizer / TfidfVectorizer.
 	     - Probar varios modelos:
