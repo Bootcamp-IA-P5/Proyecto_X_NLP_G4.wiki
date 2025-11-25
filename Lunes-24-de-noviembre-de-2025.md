@@ -1,4 +1,4 @@
-# Daily Scrum – Lunes 22 de noviembre de 2025
+# Daily Scrum – Lunes 24 de noviembre de 2025
 
 ### Asistentes: 
 Yeder, Andrés, Mónica y Alfonso 
