@@ -19,19 +19,19 @@ Revisión evolución de EDA
 	- Entender datos, distribución, longitud, desbalanceo, etc.
 2. Preprocesamiento básico (Notebook 02)
         - clean_text sobre Text:
-           - emoji → texto 
-           - lowercase
-           - eliminar URLs, menciones, hashtags, saltos de línea…
+           * emoji → texto 
+           * lowercase
+           * eliminar URLs, menciones, hashtags, saltos de línea…
         - (Opcional) normalización extra (acentos, repeticiones de caracteres).
         - Guardar CSV limpio con text_clean.
 3. Modelado clásico (Notebook 03 – baseline)
         - Sobre text_clean:
              - Tokenización + stopwords + (opcional) stemming/lemmatización.  
-                     > Esto se puede dejar “implícito” si se usa CountVectorizer / TfidfVectorizer, que ya tokenizan, y simplemente se le pasaría una lista de stopwords.
+                     * Esto se puede dejar “implícito” si se usa CountVectorizer / TfidfVectorizer, que ya tokenizan, y simplemente se le pasaría una lista de stopwords.
              - Vectorización:
-                      > CountVectorizer / TfidfVectorizer.
+                      * CountVectorizer / TfidfVectorizer.
 	     - Probar varios modelos:
-                      > Logistic Regression, Linear SVM, Naive Bayes…
+                      * Logistic Regression, Linear SVM, Naive Bayes…
       - Evaluar métricas (F1, accuracy, recall de clase tóxica, etc.).
       - Elegir baseline.
 4. Modelos más complejos (ensembles, redes, transformers)
